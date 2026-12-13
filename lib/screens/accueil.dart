@@ -4,6 +4,7 @@ import '../models/destination.dart';
 import '../services/voyage_service.dart';
 import '../utils/couleurs.dart';
 import 'connexion.dart';
+import 'detail.dart';
 
 class PageAccueil extends StatefulWidget {
   const PageAccueil({super.key});
@@ -132,6 +133,17 @@ class _PageAccueilState extends State<PageAccueil> {
                                       color: Couleurs.brunFonce,
                                     ),
                                   ),
+                                  onTap: () {
+                                    Navigator.push(
+                                      context,
+                                      MaterialPageRoute(
+                                        builder: (context) =>
+                                            PageDetail(favoris[index]),
+                                      ),
+                                    ).then((value) {
+                                      setState(() {});
+                                    });
+                                  },
                                 ),
                               );
                             },

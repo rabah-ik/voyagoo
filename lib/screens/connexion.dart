@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 
 import '../services/voyage_service.dart';
 import '../utils/couleurs.dart';
-import 'accueil.dart';
 import 'inscription.dart';
+import 'principale.dart';
 
 class PageConnexion extends StatefulWidget {
   const PageConnexion({super.key});
@@ -117,7 +117,7 @@ class _PageConnexionState extends State<PageConnexion> {
                                 Navigator.pushReplacement(
                                   context,
                                   MaterialPageRoute(
-                                    builder: (context) => PageAccueil(),
+                                    builder: (context) => PagePrincipale(),
                                   ),
                                 );
                               } else {

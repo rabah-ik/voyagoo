@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
 
+import 'screens/connexion.dart';
+import 'utils/couleurs.dart';
+
 void main() {
   runApp(const MainApp());
 }
@@ -12,10 +15,10 @@ class MainApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Voyagoo',
-      home: Scaffold(
-        appBar: AppBar(title: Text('Voyagoo')),
-        body: Center(child: Text('Bienvenue sur Voyagoo !')),
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(seedColor: Couleurs.brunFonce),
       ),
+      home: PageConnexion(),
     );
   }
 }

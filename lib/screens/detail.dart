@@ -4,6 +4,7 @@ import '../models/destination.dart';
 import '../services/voyage_service.dart';
 import '../utils/couleurs.dart';
 import 'itineraire.dart';
+import 'reservation.dart';
 
 class PageDetail extends StatefulWidget {
   final Destination destination;
@@ -121,11 +122,10 @@ class _PageDetailState extends State<PageDetail> {
                   padding: EdgeInsets.all(15),
                 ),
                 onPressed: () {
-                  ScaffoldMessenger.of(context).showSnackBar(
-                    SnackBar(
-                      content: Text(
-                        'La réservation arrive à la prochaine étape.',
-                      ),
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (context) => PageReservation(d, null),
                     ),
                   );
                 },

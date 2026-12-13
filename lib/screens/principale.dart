@@ -4,6 +4,7 @@ import '../utils/couleurs.dart';
 import 'accueil.dart';
 import 'explorer.dart';
 import 'mes_voyages.dart';
+import 'recherche.dart';
 
 class PagePrincipale extends StatefulWidget {
   const PagePrincipale({super.key});
@@ -17,7 +18,12 @@ class _PagePrincipaleState extends State<PagePrincipale> {
 
   @override
   Widget build(BuildContext context) {
-    List<Widget> pages = [PageAccueil(), PageExplorer(), PageMesVoyages()];
+    List<Widget> pages = [
+      PageAccueil(),
+      PageExplorer(),
+      PageRecherche(),
+      PageMesVoyages(),
+    ];
 
     return Scaffold(
       body: pages[indexActuel],
@@ -34,6 +40,7 @@ class _PagePrincipaleState extends State<PagePrincipale> {
         items: [
           BottomNavigationBarItem(icon: Icon(Icons.home), label: 'Accueil'),
           BottomNavigationBarItem(icon: Icon(Icons.explore), label: 'Explorer'),
+          BottomNavigationBarItem(icon: Icon(Icons.search), label: 'Recherche'),
           BottomNavigationBarItem(
             icon: Icon(Icons.card_travel),
             label: 'Voyages',

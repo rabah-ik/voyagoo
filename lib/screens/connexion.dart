@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../services/voyage_service.dart';
 import '../utils/couleurs.dart';
+import 'accueil.dart';
 import 'inscription.dart';
 
 class PageConnexion extends StatefulWidget {
@@ -111,6 +112,12 @@ class _PageConnexionState extends State<PageConnexion> {
                                     content: Text(
                                       'Bienvenue ${VoyageService.utilisateurConnecte!.nom} !',
                                     ),
+                                  ),
+                                );
+                                Navigator.pushReplacement(
+                                  context,
+                                  MaterialPageRoute(
+                                    builder: (context) => PageAccueil(),
                                   ),
                                 );
                               } else {
